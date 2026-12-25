@@ -1,82 +1,47 @@
-![Banner](banner.png)
+<!-- One picture, cut into links. No spaces between the slices, or the sky shows seams.
+     Redrawn every day by scripts/profile.mjs in github.com/asish918/portfolio, so edit it there. -->
+<p align="center"><a href="https://asish918.github.io/portfolio/"><img src="world/hero.svg" width="100%" align="top" alt="Namaste, I'm Asish. Senior Software Engineer who ships."></a><a href="https://asish918.github.io/portfolio/"><img src="world/key-portfolio.svg" width="20%" align="top" alt="Portfolio"></a><a href="https://asish918.github.io/portfolio/#career"><img src="world/key-career.svg" width="20%" align="top" alt="Career"></a><a href="https://asish918.github.io/portfolio/asish-mahapatra-resume.pdf"><img src="world/key-resume.svg" width="20%" align="top" alt="Resume"></a><a href="https://www.linkedin.com/in/asishmahapatra918"><img src="world/key-linkedin.svg" width="20%" align="top" alt="LinkedIn"></a><a href="https://asish918.github.io/portfolio/#contact"><img src="world/key-contact.svg" width="20%" align="top" alt="Say hello"></a><a href="https://asish918.github.io/portfolio/#sde-3"><img src="world/sde-3.svg" width="100%" align="top" alt="Senior Software Engineer, Jul 2026 to now"></a><a href="https://asish918.github.io/portfolio/#sde-2"><img src="world/sde-2.svg" width="100%" align="top" alt="Software Engineer, Jul 2025 to Jul 2026"></a><a href="https://asish918.github.io/portfolio/#sde-1"><img src="world/sde-1.svg" width="100%" align="top" alt="Software Developer, Jul 2024 to Jul 2025"></a><a href="https://asish918.github.io/portfolio/#intern"><img src="world/intern.svg" width="100%" align="top" alt="SDE Intern, Jan 2024 to Jul 2024"></a><a href="https://github.com/asish918?tab=repositories"><img src="world/projects.svg" width="100%" align="top" alt="Side projects, in orbit"></a><a href="https://github.com/asish918/NextJS-Hotel-Booking"><img src="world/repo-nextjs-hotel-booking.svg" width="25%" align="top" alt="Hotel Booking: An Airbnb-style booking site, server-rendered"></a><a href="https://github.com/asish918/Discord-Clone"><img src="world/repo-discord-clone.svg" width="25%" align="top" alt="Discord Clone: Text, voice and video rooms over WebRTC"></a><a href="https://github.com/asish918/Collaborator"><img src="world/repo-collaborator.svg" width="25%" align="top" alt="Collaborator: A shared workspace with live documents"></a><a href="https://github.com/asish918/Web-Shop"><img src="world/repo-web-shop.svg" width="25%" align="top" alt="Web Shop: A storefront with its own admin and CMS"></a><a href="https://github.com/asish918/NextJS-Music"><img src="world/repo-nextjs-music.svg" width="25%" align="top" alt="Music Player: A Spotify-style player with its own library"></a><a href="https://github.com/asish918/ECommerce-Mobile"><img src="world/repo-ecommerce-mobile.svg" width="25%" align="top" alt="E-Commerce App: A Material Design shop in Jetpack Compose"></a><a href="https://github.com/asish918/JetNewsApp"><img src="world/repo-jetnewsapp.svg" width="25%" align="top" alt="News App: A vintage newspaper for your phone"></a><a href="https://github.com/asish918/JetMusic"><img src="world/repo-jetmusic.svg" width="25%" align="top" alt="JetMusic: A native music player in Jetpack Compose"></a><a href="https://asish918.github.io/portfolio/#toolbox"><img src="world/toolbox.svg" width="100%" align="top" alt="The toolbox, honestly."></a><a href="https://github.com/asish918"><img src="world/city.svg" width="100%" align="top" alt="1,021 contributions in the last year, drawn as a city"></a><a href="https://asish918.github.io/portfolio/#contact"><img src="world/footer.svg" width="100%" align="top" alt="Got something that needs building? Say hello."></a></p>
 
-<div align="center">
-   <h1>नमस्ते, I'm <a href="https://asish918.netlify.app">Asish</a> <img src="https://raw.githubusercontent.com/asish918/asish918/main/wavy.gif" width="25px"> </h1>
-</div>
-
-<div align="center">
-<h3><img src="https://raw.githubusercontent.com/asish918/asish918/main/keytap.gif" width="30"> 🙎 Asish Mahapatra | 💻 Full Stack Developer📱 | 🇮🇳 India ❤️ <img src="https://raw.githubusercontent.com/asish918/asish918/main/keytap.gif" width="30"></h3>
-</div>
-
-<div align="center">
-
-![Readme Quotes](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=catppuccin&quote=When%20in%20doubt%2C%20use%20Brute%20Force&author=Ken%20Thompson)
-
-</div>
-
-<div align="center">
-
-### <img src="https://raw.githubusercontent.com/asish918/asish918/main/flying.gif" width="50"> 𝔸 𝕃𝕚𝕥𝕥𝕝𝕖 𝕄𝕠𝕣𝕖 𝔸𝕓𝕠𝕦𝕥 𝕄𝕖
-
-<div style="display: flex" height="400">
-<img src="./busy.gif" width="100%" height="500" >
-<div align="center" style="padding-left: 20px; display: flex; flex-direction: column;">
-   <img style="padding-top: 10px" src="https://skillicons.dev/icons?i=js,html,css,react,tailwind,mui,express,c,netlify,vercel,ts,nodejs,graphql,nextjs,sass,dart,flutter,kotlin,mongodb,mysql,postgres,firebase,supabase,aws,mongodb,java,spring,dart,cpp,git,github,vim,linux, docker" />
-
-<div style="margin-top: 50px; padding: 10px; background-color: white; text-align: center; border-radius: 10px; color: black">
-My favorite part of programming is
-building. I love watching
-how code translates to beautiful UIs and Interactions with a User. My core stack
-is React, Next.js, Node.js, SpringBoot, MongoDB and AWS. I am always looking forward to
-learning new technologies. I am currently working at
-Kickdrum as an Software Developer (SDE-1)
-</div>
-
-</div>
-</div>
-</div>
-
+<details>
+<summary><b>cat README.txt</b> (the same thing, in plain text)</summary>
 <br>
 
----
+**Senior Software Engineer** · Jul 2026 to now
 
-<br>
-<div align="center" >
+- **AI Agent Harness:** 25+ tested screens in 2 weeks, shipped to the App Store and Google Play.
+- **Performance Management:** CloudFormation to CDK with zero downtime and zero data loss.
+- **Mentoring:** 30+ engineering interns led across frontend, backend and AWS.
 
-![Asish's GitHub stats](https://github-readme-stats.vercel.app/api?username=asish918&show_icons=true&theme=onedark)
+**Software Engineer** · Jul 2025 to Jul 2026
 
-[![GitHub Streak](https://streak-stats.demolab.com/?user=asish918&theme=dark)](https://git.io/streak-stats)
+- **USAF Pilot Scheduler:** Mission scheduling moved from Knockout.js to React, at full feature parity.
+- **Real-Time Events:** The platform's flagship live dashboard, streaming end to end.
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=asish918&theme=dark&layout=compact&&size_weight=0.5&count_weight=0.5)
+**Software Developer** · Jul 2024 to Jul 2025
 
-</div>
+- **Talent Acquisition:** 15+ screens shipped in a single sprint.
+- **Telecom Charging:** ~33% lower latency from JVM and AWS SDK upgrades.
+- **Performance Assessment:** ~90% lower infrastructure cost after going serverless.
 
-<div align="center">
+**SDE Intern** · Jan 2024 to Jul 2024
 
-## ℙ𝕚𝕟𝕟𝕖𝕕 ℝ𝕖𝕡𝕠𝕤
+- **Hotel Booking:** A multi-tenant booking engine that stays consistent under contention.
 
-<div style="display: flex;">
+**Side projects**
 
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=asish918&repo=NextJS-Hotel-Booking&theme=dark)](https://github.com/asish918/NextJS-Hotel-Booking)
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=asish918&repo=Discord-Clone&theme=dark)](https://github.com/asish918/Discord-Clone)
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=asish918&repo=NextJS-Music&theme=dark)](https://github.com/asish918/NextJS-Music)
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=asish918&repo=Collaborator&theme=dark)](https://github.com/asish918/Collaborator)
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=asish918&repo=Web-Shop&theme=dark)](https://github.com/asish918/Web-Shop)
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=asish918&repo=ECommerce-Mobile&theme=dark)](https://github.com/asish918/ECommerce-Mobile)
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=asish918&repo=JetNewsApp&theme=dark)](https://github.com/asish918/JetNewsApp)
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=asish918&repo=JetMusic&theme=dark)](https://github.com/asish918/JetMusic)
+- **[Hotel Booking](https://github.com/asish918/NextJS-Hotel-Booking):** An Airbnb-style booking site, server-rendered
+- **[Discord Clone](https://github.com/asish918/Discord-Clone):** Text, voice and video rooms over WebRTC
+- **[Collaborator](https://github.com/asish918/Collaborator):** A shared workspace with live documents
+- **[Web Shop](https://github.com/asish918/Web-Shop):** A storefront with its own admin and CMS
+- **[Music Player](https://github.com/asish918/NextJS-Music):** A Spotify-style player with its own library
+- **[E-Commerce App](https://github.com/asish918/ECommerce-Mobile):** A Material Design shop in Jetpack Compose
+- **[News App](https://github.com/asish918/JetNewsApp):** A vintage newspaper for your phone
+- **[JetMusic](https://github.com/asish918/JetMusic):** A native music player in Jetpack Compose
 
-</div>
+**On GitHub**
 
-</div>
+1,021 contributions in the last year and 3,067 since 2021. Longest streak: 33 days. Mostly TypeScript, JavaScript, Jupyter Notebook.
 
-<h2 align="center">🤝 Collaboration over Competition</h2>
-<h1 align='center'>⚡️<i>Stay awesome!</i>⚡️</h1>
-<p align="center">
-        <img src="https://raw.githubusercontent.com/mayhemantt/mayhemantt/Update/svg/Bottom.svg" alt="Github Stats" />
-</p>
+[Portfolio](https://asish918.github.io/portfolio/) · [Resume](https://asish918.github.io/portfolio/asish-mahapatra-resume.pdf) · [LinkedIn](https://www.linkedin.com/in/asishmahapatra918) · [Say hello](https://asish918.github.io/portfolio/#contact)
 
-<!---
-asish918/asish918 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+</details>

@@ -1,0 +1,41 @@
+name: Redraw the profile
+
+on:
+  schedule:
+    - cron: "17 20 * * *" # a little before 2am in Bengaluru
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: redraw
+
+jobs:
+  redraw:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/checkout@v7
+        with:
+          repository: asish918/portfolio
+          path: portfolio
+      - uses: pnpm/action-setup@v6
+        with:
+          package_json_file: portfolio/package.json
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 26
+      - run: pnpm install --frozen-lockfile
+        working-directory: portfolio
+      - run: pnpm run readme "$GITHUB_WORKSPACE"
+        working-directory: portfolio
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: Commit if anything changed
+        run: |
+          git add README.md world
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: redraw the sky"
+          git push
